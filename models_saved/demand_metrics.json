@@ -1,0 +1,530 @@
+{
+  "horizons": {
+    "7": {
+      "n_train": 45654,
+      "n_val": 11320,
+      "train_date_range": [
+        "2015-01-31",
+        "2016-12-15"
+      ],
+      "val_date_range": [
+        "2016-12-16",
+        "2018-01-24"
+      ],
+      "model": {
+        "rmse": 8.879470777489,
+        "mae": 3.6794549701232975,
+        "smape": 132.0944044169668,
+        "wape": 39.875380800922635
+      },
+      "naive_seasonal": {
+        "rmse": 9.687497862760507,
+        "mae": 4.129063604240283,
+        "smape": 51.96011841723928,
+        "wape": 44.747927317287996
+      },
+      "improvement_pct": {
+        "rmse_improvement_pct": 8.34092659135054,
+        "mae_improvement_pct": 10.888876442960733,
+        "smape_improvement_pct": -154.2226777780796,
+        "wape_improvement_pct": 10.888876442960727
+      },
+      "per_market": {
+        "Africa": {
+          "n_val": 612,
+          "model": {
+            "rmse": 6.2005462994919265,
+            "mae": 3.741413486975872,
+            "smape": 115.13712839121153,
+            "wape": 52.89316364123894
+          },
+          "naive_seasonal": {
+            "rmse": 8.541325913815317,
+            "mae": 4.728758169934641,
+            "smape": 77.2220256431477,
+            "wape": 66.85146685146685
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 27.405342425082452,
+            "mae_improvement_pct": 20.879576571208233,
+            "smape_improvement_pct": -49.09881919346961,
+            "wape_improvement_pct": 20.879576571208233
+          }
+        },
+        "Europe": {
+          "n_val": 5691,
+          "model": {
+            "rmse": 7.550380649100959,
+            "mae": 2.690290003085878,
+            "smape": 152.14386040345275,
+            "wape": 39.40099955623484
+          },
+          "naive_seasonal": {
+            "rmse": 7.809844698997318,
+            "mae": 2.857670005271481,
+            "smape": 36.210083809905996,
+            "wape": 41.852385609140974
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 3.3222690065741043,
+            "mae_improvement_pct": 5.8572194087085325,
+            "smape_improvement_pct": -320.16986539487306,
+            "wape_improvement_pct": 5.857219408708522
+          }
+        },
+        "LATAM": {
+          "n_val": 3959,
+          "model": {
+            "rmse": 9.783605180072458,
+            "mae": 4.784311625166687,
+            "smape": 105.5468347239402,
+            "wape": 34.37334807642805
+          },
+          "naive_seasonal": {
+            "rmse": 10.747815323395477,
+            "mae": 5.475119979792877,
+            "smape": 64.39704646759922,
+            "wape": 39.33652729384437
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 8.971219864786466,
+            "mae_improvement_pct": 12.617227698676356,
+            "smape_improvement_pct": -63.900117340078786,
+            "wape_improvement_pct": 12.61722769867636
+          }
+        },
+        "Pacific Asia": {
+          "n_val": 708,
+          "model": {
+            "rmse": 15.219779045848249,
+            "mae": 6.581559005156278,
+            "smape": 131.48091160884076,
+            "wape": 81.18020515070809
+          },
+          "naive_seasonal": {
+            "rmse": 17.225572239639845,
+            "mae": 7.5423728813559325,
+            "smape": 71.73511732064549,
+            "wape": 93.03135888501743
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 11.64427611395007,
+            "mae_improvement_pct": 12.738880605793176,
+            "smape_improvement_pct": -83.28667536869048,
+            "wape_improvement_pct": 12.73888060579318
+          }
+        },
+        "USCA": {
+          "n_val": 350,
+          "model": {
+            "rmse": 2.1437611199597364,
+            "mae": 1.2868894300548923,
+            "smape": 137.2732050784417,
+            "wape": 106.48021288870267
+          },
+          "naive_seasonal": {
+            "rmse": 3.0180409918639985,
+            "mae": 1.6228571428571428,
+            "smape": 83.20201085464242,
+            "wape": 134.2789598108747
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 28.96845583811274,
+            "mae_improvement_pct": 20.702235824082337,
+            "smape_improvement_pct": -64.9878454479472,
+            "wape_improvement_pct": 20.70223582408235
+          }
+        }
+      },
+      "time_series_cv": {
+        "n_splits": 3,
+        "folds": [
+          {
+            "rmse": 5.54072446837992,
+            "mae": 2.158542694240229,
+            "smape": 169.716061351638,
+            "wape": 59.47320638949104,
+            "fold": 1.0
+          },
+          {
+            "rmse": 5.716507010315402,
+            "mae": 2.2521127845089612,
+            "smape": 147.63098670551017,
+            "wape": 59.043364214154074,
+            "fold": 2.0
+          },
+          {
+            "rmse": 9.488488305134746,
+            "mae": 3.9940600412819265,
+            "smape": 123.40792299644608,
+            "wape": 34.02250709767731,
+            "fold": 3.0
+          }
+        ],
+        "mean_rmse": 6.9152399279433565,
+        "mean_mae": 2.801571840010372,
+        "mean_smape": 146.91832368453143,
+        "mean_wape": 50.84635923377414
+      }
+    },
+    "14": {
+      "n_train": 44814,
+      "n_val": 11153,
+      "train_date_range": [
+        "2015-01-31",
+        "2016-12-08"
+      ],
+      "val_date_range": [
+        "2016-12-09",
+        "2018-01-17"
+      ],
+      "model": {
+        "rmse": 10.290745870010255,
+        "mae": 4.180408815197936,
+        "smape": 135.79828577076952,
+        "wape": 45.191090050404256
+      },
+      "naive_seasonal": {
+        "rmse": 10.362760334842001,
+        "mae": 4.405720433963956,
+        "smape": 54.27484544195804,
+        "wape": 47.626755580541044
+      },
+      "improvement_pct": {
+        "rmse_improvement_pct": 0.694935157282529,
+        "mae_improvement_pct": 5.114069813170164,
+        "smape_improvement_pct": -150.20483184239245,
+        "wape_improvement_pct": 5.114069813170168
+      },
+      "per_market": {
+        "Africa": {
+          "n_val": 612,
+          "model": {
+            "rmse": 6.55213618940393,
+            "mae": 3.8851387327319684,
+            "smape": 114.54061153173254,
+            "wape": 54.9250382174166
+          },
+          "naive_seasonal": {
+            "rmse": 7.3724447218321405,
+            "mae": 4.209150326797386,
+            "smape": 70.6964005745011,
+            "wape": 59.50565950565951
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 11.126682713524017,
+            "mae_improvement_pct": 7.697790977020008,
+            "smape_improvement_pct": -62.0176000488563,
+            "wape_improvement_pct": 7.697790977020014
+          }
+        },
+        "Europe": {
+          "n_val": 5642,
+          "model": {
+            "rmse": 9.084108842726488,
+            "mae": 3.1575062732388064,
+            "smape": 150.24509283250703,
+            "wape": 45.95194591831754
+          },
+          "naive_seasonal": {
+            "rmse": 9.165306098205537,
+            "mae": 3.2991846862814604,
+            "smape": 40.27056678258219,
+            "wape": 48.01382583574082
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 0.8859197348023814,
+            "mae_improvement_pct": 4.2943462253500275,
+            "smape_improvement_pct": -273.0890941855106,
+            "wape_improvement_pct": 4.294346225350036
+          }
+        },
+        "LATAM": {
+          "n_val": 3910,
+          "model": {
+            "rmse": 12.35627322861079,
+            "mae": 5.806563386447723,
+            "smape": 118.58263149087279,
+            "wape": 41.26588178598022
+          },
+          "naive_seasonal": {
+            "rmse": 12.005401597580216,
+            "mae": 6.0289002557544755,
+            "smape": 65.97726050908452,
+            "wape": 42.84597768003199
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": -2.9226146928837102,
+            "mae_improvement_pct": 3.687851181391428,
+            "smape_improvement_pct": -79.73257843063209,
+            "wape_improvement_pct": 3.687851181391441
+          }
+        },
+        "Pacific Asia": {
+          "n_val": 639,
+          "model": {
+            "rmse": 11.912256586029088,
+            "mae": 5.144162500443343,
+            "smape": 123.24946863715847,
+            "wape": 70.95013679653134
+          },
+          "naive_seasonal": {
+            "rmse": 13.937766889028355,
+            "mae": 6.042253521126761,
+            "smape": 74.78922874763519,
+            "wape": 83.33693071443989
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 14.53253106560223,
+            "mae_improvement_pct": 14.863511064923692,
+            "smape_improvement_pct": -64.79574759761856,
+            "wape_improvement_pct": 14.863511064923674
+          }
+        },
+        "USCA": {
+          "n_val": 350,
+          "model": {
+            "rmse": 2.134865110383128,
+            "mae": 1.259890111609638,
+            "smape": 155.32032455574617,
+            "wape": 104.24622672892986
+          },
+          "naive_seasonal": {
+            "rmse": 2.826911489846927,
+            "mae": 1.4657142857142857,
+            "smape": 83.12345861421491,
+            "wape": 121.27659574468085
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 24.480652540744114,
+            "mae_improvement_pct": 14.04258497789995,
+            "smape_improvement_pct": -86.85498311205365,
+            "wape_improvement_pct": 14.042584977899942
+          }
+        }
+      },
+      "time_series_cv": {
+        "n_splits": 3,
+        "folds": [
+          {
+            "rmse": 6.924154453123889,
+            "mae": 2.5683537465231008,
+            "smape": 170.84650053048466,
+            "wape": 76.1121721262885,
+            "fold": 1.0
+          },
+          {
+            "rmse": 6.58964710605053,
+            "mae": 2.4290342125240723,
+            "smape": 153.47232159975576,
+            "wape": 65.6974721417745,
+            "fold": 2.0
+          },
+          {
+            "rmse": 10.35787324280992,
+            "mae": 4.313211343212956,
+            "smape": 97.2179995011357,
+            "wape": 37.07315498798728,
+            "fold": 3.0
+          }
+        ],
+        "mean_rmse": 7.95722493399478,
+        "mean_mae": 3.1035331007533764,
+        "mean_smape": 140.51227387712535,
+        "mean_wape": 59.62759975201675
+      }
+    },
+    "30": {
+      "n_train": 43120,
+      "n_val": 10675,
+      "train_date_range": [
+        "2015-01-31",
+        "2016-11-24"
+      ],
+      "val_date_range": [
+        "2016-11-25",
+        "2018-01-01"
+      ],
+      "model": {
+        "rmse": 12.600869584761595,
+        "mae": 5.146154106529813,
+        "smape": 126.56995114052718,
+        "wape": 54.434398619902645
+      },
+      "naive_seasonal": {
+        "rmse": 12.364025780038691,
+        "mae": 5.172084309133489,
+        "smape": 60.74893336399653,
+        "wape": 54.70868014268728
+      },
+      "improvement_pct": {
+        "rmse_improvement_pct": -1.915588085437999,
+        "mae_improvement_pct": 0.5013491863983357,
+        "smape_improvement_pct": -108.34925673862143,
+        "wape_improvement_pct": 0.5013491863983413
+      },
+      "per_market": {
+        "Africa": {
+          "n_val": 564,
+          "model": {
+            "rmse": 6.925322072995583,
+            "mae": 4.041523908399104,
+            "smape": 114.97751629306019,
+            "wape": 56.772589896316184
+          },
+          "naive_seasonal": {
+            "rmse": 8.39494951175792,
+            "mae": 4.574468085106383,
+            "smape": 68.21807700231443,
+            "wape": 64.25902864259028
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 17.50609025943497,
+            "mae_improvement_pct": 11.650407583833534,
+            "smape_improvement_pct": -68.54405950076745,
+            "wape_improvement_pct": 11.650407583833527
+          }
+        },
+        "Europe": {
+          "n_val": 5484,
+          "model": {
+            "rmse": 11.317097808849732,
+            "mae": 4.062885960925627,
+            "smape": 146.2421418128722,
+            "wape": 58.047276494675216
+          },
+          "naive_seasonal": {
+            "rmse": 11.573647094806704,
+            "mae": 4.164113785557987,
+            "smape": 48.442792101402546,
+            "wape": 59.493538974572736
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 2.216667605772166,
+            "mae_improvement_pct": 2.4309572179184804,
+            "smape_improvement_pct": -201.88627754311074,
+            "wape_improvement_pct": 2.4309572179184795
+          }
+        },
+        "LATAM": {
+          "n_val": 3792,
+          "model": {
+            "rmse": 15.770561591386702,
+            "mae": 7.399288065923431,
+            "smape": 99.0375759333223,
+            "wape": 51.13745780050603
+          },
+          "naive_seasonal": {
+            "rmse": 14.736620549911283,
+            "mae": 7.146888185654008,
+            "smape": 73.23432333403474,
+            "wape": 49.39308886782824
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": -7.016133977078236,
+            "mae_improvement_pct": -3.5316052764903483,
+            "smape_improvement_pct": -35.23382401117349,
+            "wape_improvement_pct": -3.5316052764903447
+          }
+        },
+        "Pacific Asia": {
+          "n_val": 521,
+          "model": {
+            "rmse": 6.329466922959099,
+            "mae": 3.5952494405658157,
+            "smape": 116.36890756513134,
+            "wape": 57.528407817407555
+          },
+          "naive_seasonal": {
+            "rmse": 7.733318993081328,
+            "mae": 4.188099808061421,
+            "smape": 76.44691960917723,
+            "wape": 67.01474201474201
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 18.153293189873526,
+            "mae_improvement_pct": 14.15559310106371,
+            "smape_improvement_pct": -52.221839885830526,
+            "wape_improvement_pct": 14.155593101063701
+          }
+        },
+        "USCA": {
+          "n_val": 314,
+          "model": {
+            "rmse": 2.2515269687364317,
+            "mae": 1.413005377821921,
+            "smape": 153.236671189359,
+            "wape": 111.75911552546175
+          },
+          "naive_seasonal": {
+            "rmse": 3.035354311473101,
+            "mae": 1.6337579617834395,
+            "smape": 85.43374887969748,
+            "wape": 129.21914357682618
+          },
+          "improvement_pct": {
+            "rmse_improvement_pct": 25.823256934913363,
+            "mae_improvement_pct": 13.511951532927254,
+            "smape_improvement_pct": -79.36315940570206,
+            "wape_improvement_pct": 13.511951532927252
+          }
+        }
+      },
+      "time_series_cv": {
+        "n_splits": 3,
+        "folds": [
+          {
+            "rmse": 9.085715408586443,
+            "mae": 3.4205584445568307,
+            "smape": 170.2193666621757,
+            "wape": 123.02775829661937,
+            "fold": 1.0
+          },
+          {
+            "rmse": 8.713867129852437,
+            "mae": 3.00671539683664,
+            "smape": 141.01818735914938,
+            "wape": 86.81653923858809,
+            "fold": 2.0
+          },
+          {
+            "rmse": 12.684720537857933,
+            "mae": 5.250226661250821,
+            "smape": 105.782210161809,
+            "wape": 45.35701767806716,
+            "fold": 3.0
+          }
+        ],
+        "mean_rmse": 10.161434358765604,
+        "mean_mae": 3.892500167548097,
+        "mean_smape": 139.0065880610447,
+        "mean_wape": 85.06710507109155
+      }
+    }
+  },
+  "test_fraction": 0.2,
+  "random_seed": 42,
+  "use_web_traffic": false,
+  "feature_columns": [
+    "market",
+    "category",
+    "orders",
+    "lag_7",
+    "lag_14",
+    "lag_28",
+    "rolling_mean_7",
+    "rolling_mean_30",
+    "rolling_std_7",
+    "rolling_std_30",
+    "day_of_week",
+    "month",
+    "quarter",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos",
+    "quarter_sin",
+    "quarter_cos"
+  ],
+  "baseline_definition": "naive_seasonal (last observed orders at forecast origin t)"
+}

@@ -1,0 +1,32 @@
+{
+  "Africa": {
+    "Standard Class": {"p_late": 0.35, "mean_delay_days": 1.5, "std_delay_days": 0.5},
+    "First Class": {"p_late": 0.95, "mean_delay_days": 1.0, "std_delay_days": 0.0},
+    "Second Class": {"p_late": 0.74, "mean_delay_days": 2.5, "std_delay_days": 1.1},
+    "Same Day": {"p_late": 0.42, "mean_delay_days": 1.0, "std_delay_days": 0.0}
+  },
+  "Europe": {
+    "Standard Class": {"p_late": 0.37, "mean_delay_days": 1.5, "std_delay_days": 0.5},
+    "First Class": {"p_late": 0.97, "mean_delay_days": 1.0, "std_delay_days": 0.0},
+    "Second Class": {"p_late": 0.76, "mean_delay_days": 2.5, "std_delay_days": 1.1},
+    "Same Day": {"p_late": 0.35, "mean_delay_days": 1.0, "std_delay_days": 0.0}
+  },
+  "LATAM": {
+    "Standard Class": {"p_late": 0.33, "mean_delay_days": 1.5, "std_delay_days": 0.5},
+    "First Class": {"p_late": 0.93, "mean_delay_days": 1.0, "std_delay_days": 0.0},
+    "Second Class": {"p_late": 0.72, "mean_delay_days": 2.5, "std_delay_days": 1.1},
+    "Same Day": {"p_late": 0.47, "mean_delay_days": 1.0, "std_delay_days": 0.0}
+  },
+  "Pacific Asia": {
+    "Standard Class": {"p_late": 0.33, "mean_delay_days": 1.5, "std_delay_days": 0.5},
+    "First Class": {"p_late": 0.94, "mean_delay_days": 1.0, "std_delay_days": 0.0},
+    "Second Class": {"p_late": 0.73, "mean_delay_days": 2.5, "std_delay_days": 1.1},
+    "Same Day": {"p_late": 0.44, "mean_delay_days": 1.0, "std_delay_days": 0.0}
+  },
+  "USCA": {
+    "Standard Class": {"p_late": 0.34, "mean_delay_days": 1.5, "std_delay_days": 0.5},
+    "First Class": {"p_late": 0.94, "mean_delay_days": 1.0, "std_delay_days": 0.0},
+    "Second Class": {"p_late": 0.73, "mean_delay_days": 2.5, "std_delay_days": 1.1},
+    "Same Day": {"p_late": 0.41, "mean_delay_days": 1.0, "std_delay_days": 0.0}
+  }
+}
